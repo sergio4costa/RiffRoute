@@ -1,0 +1,8 @@
+{
+  "apiRequestLimit": 100,
+  "loginRequestLimit": 10,
+  "websiteRequestLimit": 50,
+  "evaluationWindowSeconds": 300,
+  "monthlyBudgetUsd": 10,
+  "budgetAlertThresholdPercent": 100
+}

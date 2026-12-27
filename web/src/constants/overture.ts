@@ -1,0 +1,23 @@
+export const OVERTURE_RELEASE = "2026-12-16.0";
+export const OVERTURE_RELEASE_PATTERN = /^\d{4}-\d{2}-\d{2}\.\d+$/;
+export const OVERTURE_PUBLIC_PATH = "/overture";
+export const OVERTURE_STATES_FILE = "states.json";
+export const OVERTURE_CITIES_INDEX_FILE = "cities-index.json";
+export const OVERTURE_MANIFEST_FILE = "manifest.json";
+export const OVERTURE_STAC_ORIGIN = "https://stac.overturemaps.org";
+export const OVERTURE_INDEX_URL = `${OVERTURE_STAC_ORIGIN}/${OVERTURE_RELEASE}/collections.parquet`;
+export const OVERTURE_BUCKET = "overturemaps-us-west-2";
+export const OVERTURE_STORAGE_ORIGIN = `https://${OVERTURE_BUCKET}.s3.us-west-2.amazonaws.com`;
+export const OVERTURE_PLACES_PREFIX = "theme=places/type=place/";
+export const OVERTURE_DIVISIONS_SOURCE = `${OVERTURE_STORAGE_ORIGIN}/release/${OVERTURE_RELEASE}/theme=divisions/type=division/`
+  + "part-00000-bae4b817-420b-5b7b-9954-a59edf2cdea3-c000.zstd.parquet";
+export const OVERTURE_QUERY_KEY = "overture";
+export const OVERTURE_STATES_QUERY = "states";
+export const OVERTURE_CITIES_QUERY = "cities";
+export const OVERTURE_NATIONAL_CITIES_QUERY = "national-cities";
+export const OVERTURE_VENUES_QUERY = "venues";
+export const OVERTURE_VENUE_MANIFEST_QUERY = "venue-manifest";
+export const CATALOG_STALE_TIME = 60_000;
+export const OVERTURE_ATTRIBUTION_URL = "https://docs.overturemaps.org/attribution/";
+export const OVERTURE_WEBSITE_URL = "https://overturemaps.org/";
+export const OPENSTREETMAP_COPYRIGHT_URL = "https://www.openstreetmap.org/copyright";

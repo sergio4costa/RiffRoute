@@ -1,0 +1,13 @@
+{
+  "environment": {
+    "AWS_LAMBDA_EXEC_WRAPPER": "/opt/bootstrap",
+    "AWS_LWA_INVOKE_MODE": "response_stream",
+    "AWS_LWA_ERROR_STATUS_CODES": "500-599",
+    "AWS_LWA_READINESS_CHECK_HEALTHY_STATUS": "200-399",
+    "AWS_LWA_READINESS_CHECK_TIMEOUT_SECONDS": "9",
+    "DAILY_LOCATION_CALL_LIMIT": "500",
+    "LOG_LEVEL": "info",
+    "PORT": "3000",
+    "HOSTNAME": "0.0.0.0"
+  }
+}

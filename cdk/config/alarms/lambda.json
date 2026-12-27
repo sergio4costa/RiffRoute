@@ -1,0 +1,7 @@
+{
+  "errors": {
+    "threshold": 1,
+    "evaluationPeriods": 1,
+    "periodMinutes": 5
+  }
+}

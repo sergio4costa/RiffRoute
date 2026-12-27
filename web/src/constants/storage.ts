@@ -1,0 +1,12 @@
+export { LOCATION_QUOTA_TTL_ATTRIBUTE, TOUR_TABLE_KEY } from "../../../shared/constants.ts";
+export const TOUR_TABLE_VERSION_ATTRIBUTE = "version";
+export const TOUR_KEY_CONDITION = "#scope = :scope";
+export const TOUR_CREATE_CONDITION = "attribute_not_exists(#scope)";
+export const TOUR_UPDATE_CONDITION = "attribute_exists(#scope) AND #version = :version";
+export const TOUR_EXPRESSION_ALIAS = { scope: "#scope", version: "#version" } as const;
+export const TOUR_EXPRESSION_VALUE = { scope: ":scope", version: ":version" } as const;
+export const LOCATION_QUOTA_SCOPE = "location-quota";
+export const LOCATION_QUOTA_COUNT_ATTRIBUTE = "requests";
+export const LOCATION_QUOTA_UPDATE = "SET #expires = :expires ADD #count :one";
+export const LOCATION_QUOTA_CONDITION = "attribute_not_exists(#count) OR #count < :limit";
+export const LOCATION_QUOTA_EXPIRY_SECONDS = 259_200;

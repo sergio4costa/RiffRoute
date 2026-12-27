@@ -1,0 +1,15 @@
+{
+  "memorySize": 512,
+  "timeout": 30,
+  "provisionedConcurrentExecutions": 1,
+  "aliasName": "live",
+  "ephemeralStorageSize": 512,
+  "runtime": "nodejs26.x",
+  "architecture": "arm64",
+  "adapterLayerAccount": "753240598075",
+  "adapterLayerVersion": 30,
+  "environment": {
+    "NODE_ENV": "production",
+    "NEXT_TELEMETRY_DISABLED": "1"
+  }
+}

@@ -1,0 +1,9 @@
+export const AUTH_SESSION_SECONDS = 8 * 60 * 60;
+export const AUTH_SECRET_CACHE_MS = 60 * 1000;
+export const AUTH_MIN_PASSWORD_LENGTH = 8;
+export const AUTH_MIN_SESSION_SECRET_LENGTH = 32;
+export const AUTH_MAX_PASSWORD_LENGTH = 128;
+export const AUTH_LOGIN_PATH = "/login";
+export const AUTH_LOGIN_API_PATH = "/api/auth/login";
+export const AUTH_LOGOUT_API_PATH = "/api/auth/logout";
+export const AUTH_FORM_CONTENT_TYPE = "application/x-www-form-urlencoded";

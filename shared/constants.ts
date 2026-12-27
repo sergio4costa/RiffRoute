@@ -1,0 +1,13 @@
+export const TOURS_API_PATH = "/api/tours";
+export const ITINERARY_API_PATH = "/api/tours/itinerary";
+export const LOGIN_API_PATH = "/api/auth/login";
+export const VENUE_WEBSITES_API_PATH = "/api/venues/websites";
+export const TOUR_TABLE_KEY = { scope: "scope", id: "tourId" } as const;
+export const LOCATION_QUOTA_TTL_ATTRIBUTE = "expiresAt";
+export const LAMBDA_STARTUP_FILE = "run.sh";
+export const PUBLIC_DIRECTORY = "public";
+export const WEB_DIRECTORY = "web";
+export const NEXT_DIRECTORY = ".next";
+export const STANDALONE_DIRECTORY = "standalone";
+export const STATIC_DIRECTORY = "static";
+export const LAMBDA_DIRECTORY = ".lambda";

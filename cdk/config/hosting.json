@@ -1,0 +1,8 @@
+{
+  "domainName": "valid.sergioacosta.me",
+  "originConnectionAttempts": 1,
+  "errorCacheTtlSeconds": 0,
+  "accessLogPrefix": "cloudfront/",
+  "assetsCacheMaxAgeSeconds": 31536000,
+  "catalogCacheMaxAgeSeconds": 60
+}

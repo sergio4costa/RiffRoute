@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.swc/
+.lambda/
+out/
+build/
+dist/
+coverage/
+cdk.out/
+*.tsbuildinfo
+.env*
+.DS_Store
+*.pem
+npm-debug.log*
+next-env.d.ts
+web/public/maplibre-worker.mjs

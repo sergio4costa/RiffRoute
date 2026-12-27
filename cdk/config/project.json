@@ -1,0 +1,9 @@
+{
+  "project": "RiffRoute",
+  "environment": "dev",
+  "owner": "sergioacosta.me",
+  "region": "us-west-2",
+  "logRetentionDays": 30,
+  "accessLogsExpirationDays": 30,
+  "priceClass": "PRICE_CLASS_100"
+}
