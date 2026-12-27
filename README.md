@@ -8,7 +8,7 @@ application does not book venues or search for real flights.
 
 **Open the live demo in [https://valid.sergioacosta.me](https://valid.sergioacosta.me)**
 
-The password to join de demo is: live.project
+The demo password is provided separately.
 
 ## Try it
 
